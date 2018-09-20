@@ -122,6 +122,6 @@ Expression | Description
 //title | //price | Selecciona todos los elementos de título y precio en el documento
 /bookstore/book/title | //price | Selecciona todos los elementos de título del elemento de libro del elemento de librería Y todos los elementos de precio en el documento
 
-
-[XPath Syntax](https://www.w3schools.com/xml/xpath_syntax.asp)
-[XML Path Language (XPath) 2.0 (Second Edition)](https://www.w3.org/TR/xpath20/)
+### Enlaces externos
+- [XPath Syntax](https://www.w3schools.com/xml/xpath_syntax.asp)
+- [XML Path Language (XPath) 2.0 (Second Edition)](https://www.w3.org/TR/xpath20/)
