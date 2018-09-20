@@ -1,8 +1,8 @@
 # Funciones
 
   - [Definición de funciones](#definición-de-funciones)
-  - Llamando funciones
-  - Llamando funciones con un argumento XPath
+  - [Llamando funciones](#llamando-funciones)
+  - [Llamando funciones con un argumento XPath](#llamando-funciones-con-un-argumento-XPath)
 
 ### Definición de funciones
 
@@ -25,7 +25,7 @@ La función toma un argumento, llamado numero.
 La función consiste de una sentencia que expresa el retorno del argumento de la función (el cual es, numero) multiplicado por sí mismo. 
 La sentencia return especifica el valor retornado por la función.
 
-**Llamando funciones**
+### Llamando funciones
 
 ```js
 function(numero){ 
@@ -35,7 +35,7 @@ function(numero){
 
 La sentencia anterior llama a la función con el argumento 5. La función ejecuta sus sentencias y retorna el valor 25.
 
-**Llamando funciones con un argumento XPath**
+### Llamando funciones con un argumento XPath
 
 ```js
 function(link){
