@@ -1,4 +1,4 @@
 - Crawl
   - XPath
+    - [XPath](/itoxdls/scapi/wiki/XPATH)
     - [Funciones](/itoxdls/scapi/wiki/Funciones)
-    - [Llamando funciones con un argumento XPath](#llamando-funciones-con-un-argumento-xpath)
