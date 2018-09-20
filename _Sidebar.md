@@ -3,4 +3,4 @@
     - [XPath](/itoxdls/scapi/wiki/XPATH)
     - [Funciones](/itoxdls/scapi/wiki/Funciones)
 - Tools
-  - [XPath](/itoxdls/scapi/wiki/XPATH)
+  - [XPath attr](/itoxdls/scapi/wiki/XPath-attr)
