@@ -18,15 +18,16 @@ Content-Type | Required | application/json | Sen data with json
 Accept | Optional | text/html | Return to first file html how to specify the type "Accept"
 
 **Body**
+
 ```json
 {
-	"files":[
-		[
-			"name.html",
-			"...",
-			"text/html"
-		]
-	]
+  "files":[
+    [
+      "name.html",
+      "...",
+      "text/html"
+    ]
+  ]
 }
 ```
 
@@ -48,15 +49,16 @@ HTTP status code | Description
 
 
 **Response**
+
 ```json
 {
-	"files":[
-		[
-			"name.html",
-			"...",
-			"text/html"
-		]
-	]
+  "files":[
+    [
+      "name.html",
+      "...",
+      "text/html"
+    ]
+  ]
 }
 ```
 
