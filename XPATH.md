@@ -97,7 +97,7 @@ Los comodines XPath se pueden usar para seleccionar nodos HTML desconocidos.
 
 Wildcard | Description
 ---- | --------
-* | Coincide con cualquier nodo de elemento
+\* | Coincide con cualquier nodo de elemento
 @* | Coincide con cualquier nodo de atributo
 node() | Coincide con cualquier nodo de cualquier tipo
 
