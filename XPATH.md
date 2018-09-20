@@ -36,7 +36,7 @@ El xpath para obtenerlo sería algo así como esto:
     <ul>
   </body>
 </html>
-```html
+```
 
 ```
 //title/text() OR //head/title/text() 
