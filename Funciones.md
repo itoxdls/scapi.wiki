@@ -4,7 +4,7 @@
   - Llamando funciones
   - Llamando funciones con un argumento XPath
 
-# Definición de funciones
+### Definición de funciones
 
 Puede utilizar functiones para excluir o modificar resultados de los xpath, o retornar algun
 valor por defecto.
