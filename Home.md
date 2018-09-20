@@ -6,7 +6,7 @@ También hay un Tutorial más detallado que muestra paso a paso cómo crear un p
 
 Los patrones para obtener datos se describen en la sección Patrones para scapi.
 
-```
+```json
 {
    "max_request":5,
    "patterns":[
