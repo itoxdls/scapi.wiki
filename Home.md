@@ -1,6 +1,6 @@
 # Bienvenido a Scrapercloud.com
 
-Bienvenido a la documentación de Scrapercloud.com. Comience con algunas pruebas simples de cómo obtener la URL de un sitio y puede ir avanzando cuando lo necesite.
+Bienvenido a la documentación de Scrapercloud.com. Comience con algunas pruebas simples de cómo obtener las URLs de un sitio de manera facil y potente.
 
 También hay un Tutorial más detallado que muestra paso a paso cómo crear un proyecto y agregar tareas programadas (Autoscraping).
 
