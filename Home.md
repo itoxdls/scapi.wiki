@@ -23,3 +23,18 @@ Los patrones para obtener datos se describen en la sección Patrones para scapi.
    }]
 }
 ```
+### Tareas programadas
+
+Cree tareas programadas para obtener contenido en una fecha y hora especifica y puede configurarlo como lo haría en un cron
+
+```
+Example of job definition:
+    .---------------- minute (0 - 59)
+    |  .------------- hour (0 - 23)
+    |  |  .---------- day of month (1 - 31)
+    |  |  |  .------- month (1 - 12) OR jan,feb,mar,apr ...
+    |  |  |  |  .---- day of week (0 - 6) (Sunday=0 or 7) OR sun,mon,tue,wed,thu,fri,sat
+    |  |  |  |  |
+    *  *  *  *  *
+```
+
