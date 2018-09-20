@@ -20,6 +20,6 @@ Los patrones para obtener datos se describen en la sección Patrones para scapi.
        "follow":"//a/@href",
        "selectors":["root"],
        "multiple":1
-   }
+   }]
 }
 ```
