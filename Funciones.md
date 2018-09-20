@@ -1,6 +1,6 @@
 # Funciones
 
-  - Definición de funciones
+  - [#definición-de-funcionesDefinición](Definición de funciones)
   - Llamando funciones
   - Llamando funciones con un argumento XPath
 
