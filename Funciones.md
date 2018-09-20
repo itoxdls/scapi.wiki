@@ -51,4 +51,4 @@ En este caso su valor sera reemplazado por el enlace obtenido por el xpath y en 
 > El ámbito de la función es la función en la que es declarada o el programa entero si ésta es declarada en el nivel superior.
 
 Enlaces externos:
-    [Funciones - JavaScript | MDN](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Funciones)
+- [Funciones - JavaScript | MDN](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Funciones)
