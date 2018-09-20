@@ -1,3 +1,4 @@
-- [Definición de funciones](#definición-de-funciones)
-  - [Llamando funciones](#llamando-funciones)
-  - [Llamando funciones con un argumento XPath](#llamando-funciones-con-un-argumento-xpath)
+- Crawl
+  - XPath
+    - [Llamando funciones](#llamando-funciones)
+    - [Llamando funciones con un argumento XPath](#llamando-funciones-con-un-argumento-xpath)
