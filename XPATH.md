@@ -118,9 +118,9 @@ En la siguiente tabla, hemos enumerado algunas expresiones de ruta y el resultad
 
 Expression | Description
 ---- | --------
-//book/title | //book/price | Selecciona todos los elementos de título y precio de todos los elementos del libro
-//title | //price | Selecciona todos los elementos de título y precio en el documento
-/bookstore/book/title | //price | Selecciona todos los elementos de título del elemento de libro del elemento de librería Y todos los elementos de precio en el documento
+//book/title \| //book/price | Selecciona todos los elementos de título y precio de todos los elementos del libro
+//title \| //price | Selecciona todos los elementos de título y precio en el documento
+/bookstore/book/title \| //price | Selecciona todos los elementos de título del elemento de libro del elemento de librería Y todos los elementos de precio en el documento
 
 ### Enlaces externos
 - [XPath Syntax](https://www.w3schools.com/xml/xpath_syntax.asp)
