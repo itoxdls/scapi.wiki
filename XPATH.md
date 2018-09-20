@@ -1,9 +1,9 @@
 ### XPATH
 
-  - Seleccionar nodos
-  - Predicates
-  - Seleccionar nodos desconocidos
-  - Seleccionar varias rutas
+  - [Seleccionar nodos](#seleccionar-nodos)
+  - [Predicates](#predicates)
+  - [Seleccionar nodos desconocidos](#seleccionar-nodos-desconocidos)
+  - [Seleccionar varias rutas](#seleccionar-varias-rutas)
 
 **Utilizamos la potencia de XPath para la busqueda de nodos**
 
@@ -50,7 +50,7 @@ En ambos casos, el texto es "Título de la página"
 
 ### Sintaxis XPath
 
-**Seleccionar nodos**
+### Seleccionar nodos
 
 XPath usa expresiones de ruta para seleccionar nodos en un documento XML. El nodo se selecciona 
 siguiendo una ruta o pasos. Las expresiones de ruta más útiles se enumeran a continuación:
@@ -79,7 +79,7 @@ ul//a | Selecciona todos los elementos del "a" que son descendientes del element
 //a/@href | Selecciona los atributos que se nombran lang de los "a"
 
 
-**Predicates**
+### Predicates
 
 Encontrar un nodo específico o un nodo que contiene un valor específico.
 
@@ -91,7 +91,7 @@ Expression | Description
 //li/a[@class='btn'] | Selecciona todos los elementos "a" que tienen un atributo "class" con un valor de "btn"
 
 
-**Seleccionar nodos desconocidos**
+### Seleccionar nodos desconocidos
 
 Los comodines XPath se pueden usar para seleccionar nodos HTML desconocidos.
 
@@ -110,7 +110,7 @@ Wildcard | Description
 //a[@*] | Selecciona todos los elementos de título que tienen al menos un atributo de cualquier tipo
 
 
-**Seleccionar varias rutas**
+### Seleccionar varias rutas
 
 Al usar el | operador en una expresión XPath puede seleccionar varias rutas.
 
